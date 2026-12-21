@@ -1,0 +1,10 @@
+# Raw GEO matrices are too large for GitHub (download them, see data/README.md)
+data/raw/*
+!data/raw/.gitkeep
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
