@@ -19,7 +19,7 @@ Python replication of a 13-gene LASSO + GBM prognostic signature for colorectal 
 ## How to run
 
 ```bash
-git clone https://github.com/<your-username>/crc-13gene-prognostic-signature.git
+git clone https://github.com/<salmatamerfouad-ui>/crc-13gene-prognostic-signature.git
 cd crc-13gene-prognostic-signature
 pip install -r requirements.txt
 # download the two GEO series matrices into data/raw/ (see data/README.md)
