@@ -5,6 +5,27 @@ Python replication of a 13-gene LASSO + GBM prognostic signature for colorectal 
 **Reference paper:** Xun D, Li X, Huang L, Zhao Y, Chen J, Qi X. *Machine learning-based analysis identifies a 13-gene prognostic signature to improve the clinical outcomes of colorectal cancer.* J Gastrointest Oncol. 2024;15(5):2100-2116. [doi:10.21037/jgo-24-325](https://doi.org/10.21037/jgo-24-325)
 |
 
+## Repository structure
+
+```
+crc-13gene-prognostic-signature/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── notebooks/
+│   └── CRC_13gene_signature_replication.ipynb   # main analysis, run with outputs
+├── src/
+│   └── crc_13gene_signature.py                  # same code as a script 
+├── data/
+│   ├── README.md                                # where each dataset comes from
+│   ├── raw/                                     # GEO series matrices 
+│   └── processed/                               # GPL570 map and TCGA files
+├── results/
+│   ├── figures/                                 # 4 PNG figures
+│   └── tables/                                  # 13 CSV tables
+└── docs/                                        # research paper
+```
+
 ## Workflow
 
 1. Load expression data; map probes to genes (highest-mean probe per gene); z-score each gene within each cohort.
